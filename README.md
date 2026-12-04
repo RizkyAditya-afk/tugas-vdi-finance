@@ -9,8 +9,8 @@
 ---
 
 ## Tautan Utama Penugasan
-1. **URL Live Web Application:** [Isi Link Streamlit Cloud Setelah Deployment]
-2. **URL Repositori GitHub:** [Isi Link Repositori GitHub Kamu]
+1. **URL Live Web Application:** https://tugas-vdi-finance-7tcbg4deeannf24lvept77.streamlit.app
+2. **URL Repositori GitHub:** https://github.com/RizkyAditya-afk/tugas-vdi-finance
 3. **URL Sumber Data Original:** https://www.kaggle.com/datasets/kratidataset/financial-crime-analysis
 4. **URL Referensi Kode/Proyek:** https://github.com/streamlit/streamlit-example-app
 
